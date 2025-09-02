@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: food-ocr-backend
+    env: python
+    buildCommand: ""
+    startCommand: ./start.sh
+    plan: free
+    region: oregon
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.9
+    build:
+      packages:
+        - tesseract-ocr
